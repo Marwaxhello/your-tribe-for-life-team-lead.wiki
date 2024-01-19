@@ -20,8 +20,19 @@ Issues Mossari:
 Issues Ryan:
 * https://github.com/Ryank2004/the-startup-responsive-interactieve-website/issues/9
 
+***
+
 ### Code review #2
 
 Issues: Nadyta
 
 * https://github.com/Naddybs/the-startup-responsive-interactieve-website/issues/12
+
+Issues: Danique
+
+* https://github.com/xxdaniquee/the-startup-responsive-interactieve-website/issues/6
+* https://github.com/xxdaniquee/the-startup-responsive-interactieve-website/issues/7
+
+Issues Lemanuel:
+
+* https://github.com/lemuelmgsn/the-startup-responsive-interactieve-website/issues/13
