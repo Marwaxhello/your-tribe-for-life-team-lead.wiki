@@ -9,6 +9,7 @@ Daarna vroeg ik haar of ze wist waarom haar balk uitstak, en dat wist ze niet. T
 Issues Abeer:
 
 * https://github.com/Abeeryu/the-startup-responsive-interactieve-website/issues/3
+
 * https://github.com/Abeeryu/the-startup-responsive-interactieve-website/issues/4
 
 Ik stelde dezelfde vragen aan Ryan en Mossari, en zij deelden mee wat hun opdracht inhield en welke stappen ze hadden genomen. Ryan had moeite om het lettertype goed werkend te krijgen, terwijl Mossari geen specifieke problemen ondervond. Ik heb beide hun code bekeken en een issue aangemaakt voor Ryan om hem te helpen bij het implementeren van het lettertype en ervoor te zorgen dat het correct functioneert. Voor Mossari heb ik opgemerkt dat zijn pagina er goed uitzag, maar dat zijn afbeeldingen te uitgerekt waren. Ik heb feedback gegeven over hoe hij dat kon oplossen.
@@ -20,3 +21,7 @@ Issues Ryan:
 * https://github.com/Ryank2004/the-startup-responsive-interactieve-website/issues/9
 
 ### Code review #2
+
+Issues: Nadyta
+
+* https://github.com/Naddybs/the-startup-responsive-interactieve-website/issues/12
